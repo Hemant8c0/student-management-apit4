@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Aman Sharma",
+    "email": "aman.sharma@example.com",
+    "age": 21,
+    "course": "Computer Science"
+  },
+  {
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "age": 20,
+    "course": "Information Technology"
+  },
+  {
+    "name": "Rahul Patel",
+    "email": "rahul.patel@example.com",
+    "age": 22,
+    "course": "Data Science"
+  },
+  {
+    "name": "Neha Singh",
+    "email": "neha.singh@example.com",
+    "age": 19,
+    "course": "Computer Science"
+  }
+]
